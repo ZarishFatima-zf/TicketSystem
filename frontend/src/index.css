@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* small custom tweaks to mimic the design */
+.modal-backdrop {
+  background: rgba(17,24,39,0.6);
+}
+.card {
+  @apply bg-white rounded-lg p-6 shadow-sm border border-gray-200;
+}
+.small-badge {
+  @apply inline-block text-xs font-medium px-2 py-1 rounded-full bg-amber-100 text-amber-700 border;
+}
